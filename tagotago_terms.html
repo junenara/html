@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>타고타고 이용약관</title>
+<meta name="description" content="지하철·버스 도착 안내 앱 타고타고의 이용약관">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1c1f; --muted: #5b5f66; --line: #e2e5ea;
+    --accent: #0052a4; --soft: #eef3fb; --warn: #fff4d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121417; --fg: #e8eaee; --muted: #a4a9b1; --line: #2b2f35;
+            --accent: #9fc4ff; --soft: #1a2433; --warn: #3a3216; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.7 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+         word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { border-bottom: 3px solid var(--accent); padding-bottom: 16px; margin-bottom: 8px; }
+  .app { color: var(--accent); font-weight: 700; font-size: 15px; letter-spacing: .02em; margin: 0; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 4px 0 0; }
+  h2 { font-size: 20px; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+  p, li { margin: 8px 0; }
+  .summary { background: var(--soft); border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  td:first-child { font-weight: 600; }
+  /* 휴대폰에서는 표를 칸마다 한 줄씩 쌓는다 */
+  @media (max-width: 600px) {
+    thead { display: none; }
+    tr { display: block; border: 1px solid var(--line); border-radius: 12px; padding: 6px 12px; margin: 10px 0; }
+    td { display: block; border: 0; padding: 6px 0; }
+    td[data-h]::before { content: attr(data-h); display: block; color: var(--muted); font-size: 12px; font-weight: 600; }
+    td:first-child { font-size: 16px; }
+  }
+  .fill { background: var(--warn); padding: 0 4px; border-radius: 4px; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="app">타고타고 · 지하철·버스 도착 안내</p>
+  <h1>이용약관</h1>
+</header>
+<h2>제1조 (목적)</h2>
+<p>이 약관은 narait(이하 "개발자")가 제공하는 지하철·버스 도착 안내 앱 「타고타고」(이하 "앱")의 이용 조건을 정합니다.</p>
+<h2>제2조 (서비스 내용)</h2>
+<p>앱은 다음 기능을 무료로 제공합니다.</p>
+<ol>
+  <li>지하철·버스 실시간 도착 정보와 시간표 보기</li>
+  <li>내 주변 지하철역·버스 정류장 찾기와 지도 보기</li>
+  <li>하차·도착 알림, 소리 안내, 길 안내</li>
+  <li>즐겨찾기, 홈 화면 위젯</li>
+</ol>
+<p>회원 가입 없이 누구나 쓸 수 있습니다.</p>
+<h2>제3조 (정보의 정확성)</h2>
+<ol>
+  <li>도착 정보·시간표·정류장 정보는 공공데이터포털(국토교통부), 서울 열린데이터광장 등 공공기관이 제공하는 정보를 그대로 보여 주는 것입니다.</li>
+  <li>교통 상황, 기관 서버 장애, 통신 상태에 따라 실제 운행과 다르거나 늦게 나타날 수 있습니다.</li>
+  <li>하차·도착 알림은 도움을 드리는 기능이며, 휴대폰의 배터리 절약 설정·알림 설정·통신 상태에 따라 늦거나 울리지 않을 수 있습니다. 중요한 일정에는 안내 방송과 표지판도 함께 확인해 주세요.</li>
+</ol>
+<h2>제4조 (서비스의 변경·중단)</h2>
+<ol>
+  <li>개발자는 기능을 고치거나 더하거나 뺄 수 있습니다.</li>
+  <li>공공기관이 정보 제공을 멈추거나 바꾸면 해당 기능이 멈출 수 있습니다.</li>
+  <li>무료 서비스이므로, 서비스 변경·중단으로 인한 손해에 대해서는 개발자의 고의 또는 중대한 과실이 없는 한 책임지지 않습니다.</li>
+</ol>
+<h2>제5조 (이용자의 의무)</h2>
+<p>이용자는 앱을 법령과 이 약관에 맞게 써야 하며, 앱이나 앱이 쓰는 서버를 비정상적으로 호출하거나 방해해서는 안 됩니다.</p>
+<h2>제6조 (개인정보)</h2>
+<p>개인정보 처리는 <a href="https://junenara.github.io/html/tagotago_privacy.html">개인정보처리방침</a>을 따릅니다.</p>
+<h2>제7조 (책임의 제한)</h2>
+<ol>
+  <li>개발자는 앱이 보여 주는 정보를 믿고 한 행동(열차·버스를 놓침 등)으로 생긴 손해에 대해, 개발자의 고의 또는 중대한 과실이 없는 한 책임지지 않습니다.</li>
+  <li>이용자의 휴대폰·통신망·제3자 서비스(지도, 음성 인식, 문자·전화 앱) 문제로 생긴 손해도 같습니다.</li>
+</ol>
+<h2>제8조 (약관의 변경)</h2>
+<p>약관을 바꾸면 시행 7일 전부터 이 페이지에 알립니다. 이용자에게 불리한 변경은 30일 전부터 알립니다.</p>
+<h2>제9조 (준거법·관할)</h2>
+<p>이 약관은 대한민국 법을 따르며, 분쟁은 민사소송법에 따른 관할 법원에서 해결합니다.</p>
+<h2>문의</h2>
+<p>narait@narait.cc · 사업자등록번호 222-28-02048</p>
+<ul>
+  <li>시행일: 2026년 12월 4일</li>
+</ul>
+<footer>© narait · 타고타고</footer>
+</main>
+</body>
+</html>
